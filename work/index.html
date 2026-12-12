@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Noah C. Jones — Software Engineer </title>
+<title>Noah C. Jones — Design Engineer</title>
 <meta name="description" content="Noah C. Jones — Full-Stack Web Developer and Software Engineer. Accessibility-first case studies in research, systems, and shipped product.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,17 +48,26 @@
 <main id="main">
 <header class="hero">
   <div class="wrap">
-    <h1 class="hero__title" data-spec>I design it. Then I build it.</h1>
+    <h1 class="hero__title">I design it. Then I build it.</h1>
     <div class="hero__row">
-      <p class="hero__lede" data-spec>I'm Noah C. Jones, a design engineer in New Orleans. I make accessible websites, apps and games, from the first Figma frame to the deployed code.</p>
+      <p class="hero__lede">I'm Noah C. Jones, a design engineer in New Orleans. I make accessible websites, apps and games, from the first Figma frame to the deployed code.</p>
       <div class="hero__actions">
-        <a href="#work" class="btn btn--primary" data-spec>See the work</a>
+        <a href="#work" class="btn btn--primary">See the work</a>
         <a href="contact.html" class="btn btn--ghost">Hire me</a>
       </div>
     </div>
-    <button type="button" class="inspect-btn" data-inspect aria-pressed="false">Inspect this page's design</button>
   </div>
 </header>
+
+<section class="band" aria-labelledby="band-title">
+  <div class="wrap">
+    <div class="band__card">
+      <h2 id="band-title">Make a beat</h2>
+      <p class="band__intro">A web sketch of BandBuilder, my music game usability tested with kids ages 5–8. <a href="https://sozark.itch.io/bandbuilder" target="_blank" rel="noopener">Play the full game</a></p>
+      <div data-band></div>
+    </div>
+  </div>
+</section>
 
 <section class="work" id="work">
   <div class="wrap">
@@ -69,7 +78,7 @@
         <p class="project__kind">Healthcare client</p>
         <h3>Magnolia Bark Clinic</h3>
         <p>A clinic site for patients who may be older, homebound or caring for someone. Text resizing, keyboard-friendly service filters and calling within reach.</p>
-        <a class="btn btn--ghost" href="case-study-magnolia-bark.html">Read the Magnolia Bark study</a>
+        <div class="project__actions"><a class="btn btn--ghost" href="case-study-magnolia-bark.html">Read the Magnolia Bark study</a><a class="btn btn--primary" href="https://magnoliabark.vercel.app" target="_blank" rel="noopener">View Magnolia Bark live</a></div>
       </div>
     </article>
     <article class="project">
@@ -78,7 +87,7 @@
         <p class="project__kind">AI product, live</p>
         <h3>StayFinder AI</h3>
         <p>A travel concierge that swaps the filter panel for a conversation, backed by the Claude API and live listings.</p>
-        <a class="btn btn--ghost" href="case-study-stayfinder.html">Read the StayFinder study</a>
+        <div class="project__actions"><a class="btn btn--ghost" href="case-study-stayfinder.html">Read the StayFinder study</a><a class="btn btn--primary" href="https://getstayfinder.vercel.app" target="_blank" rel="noopener">View StayFinder live</a></div>
       </div>
     </article>
     <article class="project">
@@ -87,7 +96,7 @@
         <p class="project__kind">Artist client, live</p>
         <h3>NJEM</h3>
         <p>A one-scroll site and press kit for a DJ, taken from research to launch in five weeks.</p>
-        <a class="btn btn--ghost" href="case-study-njem.html">Read the NJEM study</a>
+        <div class="project__actions"><a class="btn btn--ghost" href="case-study-njem.html">Read the NJEM study</a><a class="btn btn--primary" href="https://njemhz.com" target="_blank" rel="noopener">View NJEM live</a></div>
       </div>
     </article>
     <article class="project">
@@ -96,7 +105,7 @@
         <p class="project__kind">Brand website, live</p>
         <h3>Sidéral</h3>
         <p>A beauty brand with a storefront, cart and booking flow in vanilla JavaScript.</p>
-        <a class="btn btn--ghost" href="case-study-sideral.html">Read the Sidéral study</a>
+        <div class="project__actions"><a class="btn btn--ghost" href="case-study-sideral.html">Read the Sidéral study</a><a class="btn btn--primary" href="https://sozark.github.io/SideralWebsite/" target="_blank" rel="noopener">View Sidéral live</a></div>
       </div>
     </article>
   </div>
@@ -133,6 +142,7 @@
 </footer>
 
 <script src="js/main.js" defer></script>
+<script src="js/band.js" defer></script>
 </body>
 </html>
 
