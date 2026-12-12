@@ -2,13 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Noah C. Jones — Full-Stack Web Developer &amp; Software Engineer</title>
+<title>Noah C. Jones — Software Engineer </title>
 <meta name="description" content="Noah C. Jones — Full-Stack Web Developer and Software Engineer. Accessibility-first case studies in research, systems, and shipped product.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="css/style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
 <link rel="stylesheet" href="css/style.css">
 <script>
 (function(){
@@ -20,6 +19,7 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <nav class="nav">
   <div class="nav__row">
@@ -45,99 +45,60 @@
   </div>
 </nav>
 
+<main id="main">
 <header class="hero">
   <div class="wrap">
-    <p class="hero__name">Noah C. Jones</p>
-    <p class="hero__eyebrow">Full-Stack Web Developer · Software Engineer</p>
-    <h1 class="hero__lede">
-      Hi, I'm Noah — welcome to my portfolio. 
-    </h1>
-    <div class="hero__actions">
-      <a href="#work" class="btn btn--primary">View case studies</a>
-      <a href="about.html" class="btn btn--ghost">About my process</a>
-    </div>
-
-    <div class="hero__stats">
-      <div class="stat">
-        <p class="stat__num">4+</p>
-        <p class="stat__label">shipped &amp; live products</p>
-      </div>
-      <div class="stat">
-        <p class="stat__num">5–8</p>
-        <p class="stat__label">age range usability tested</p>
-      </div>
-      <div class="stat">
-        <p class="stat__num">WCAG</p>
-        <p class="stat__label">AA/AAA design standard</p>
-      </div>
-      <div class="stat">
-        <p class="stat__num">B.S.</p>
-        <p class="stat__label">Computer Science, LSU</p>
+    <h1 class="hero__title" data-spec>I design it. Then I build it.</h1>
+    <div class="hero__row">
+      <p class="hero__lede" data-spec>I'm Noah C. Jones, a design engineer in New Orleans. I make accessible websites, apps and games, from the first Figma frame to the deployed code.</p>
+      <div class="hero__actions">
+        <a href="#work" class="btn btn--primary" data-spec>See the work</a>
+        <a href="contact.html" class="btn btn--ghost">Hire me</a>
       </div>
     </div>
+    <button type="button" class="inspect-btn" data-inspect aria-pressed="false">Inspect this page's design</button>
   </div>
 </header>
 
-<!-- Case studies -->
-<section class="section" id="work">
+<section class="work" id="work">
   <div class="wrap">
-    <div class="section__head">
-      <p class="section__eyebrow">Selected Work</p>
-      <h2 class="section__title">Case studies</h2>
-      <p class="section__sub">Three live products, an AI application, a client artist website, and an e-commerce platform, each built end-to-end from research to launch.</p>
-    </div>
-
-    <div class="grid-cases">
-
-      <a href="case-study-stayfinder.html" class="case-card">
-        <div class="case-card__media">
-          <img src="img/stayfinder.png" alt="StayFinder AI interface" loading="lazy">
-        </div>
-        <div class="case-card__body">
-          <p class="case-card__tag">AI Product · Live</p>
-          <h3 class="case-card__title">StayFinder AI</h3>
-          <p class="case-card__desc">A conversational travel concierge that replaces filter fatigue with a chat interface — deployed and used today, not a mockup.</p>
-          <div class="case-card__meta">
-            <span class="pill">Conversational UI</span>
-            <span class="pill">Full-Stack</span>
-            <span class="pill">Claude API</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="case-study-njem.html" class="case-card">
-        <div class="case-card__media">
-          <img src="img/njem-hero.png" alt="NJEM website hero" loading="lazy">
-        </div>
-        <div class="case-card__body">
-          <p class="case-card__tag">Client Website · Live</p>
-          <h3 class="case-card__title">NJEM</h3>
-          <p class="case-card__desc">A one-scroll artist site and digital EPK — research through launch shipped in five weeks for a real client.</p>
-          <div class="case-card__meta">
-            <span class="pill">UX Research</span>
-            <span class="pill">Visual Identity</span>
-            <span class="pill">Client Work</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="case-study-sideral.html" class="case-card">
-        <div class="case-card__media">
-          <img src="img/sideral.png" alt="Sidéral brand website" loading="lazy">
-        </div>
-        <div class="case-card__body">
-          <p class="case-card__tag">Brand Website · Live</p>
-          <h3 class="case-card__title">Sidéral</h3>
-          <p class="case-card__desc">A luxury beauty brand built from scratch — full storefront, cart, and booking system, no framework.</p>
-          <div class="case-card__meta">
-            <span class="pill">Visual Identity</span>
-            <span class="pill">E-Commerce UX</span>
-            <span class="pill">Front-End Build</span>
-          </div>
-        </div>
-      </a>
-
-    </div>
+    <h2>Selected work</h2>
+    <article class="project">
+      <a class="project__media" href="case-study-magnolia-bark.html" tabindex="-1" aria-hidden="true"><img src="img/magnolia-home.jpg" alt="" loading="lazy"></a>
+      <div>
+        <p class="project__kind">Healthcare client</p>
+        <h3>Magnolia Bark Clinic</h3>
+        <p>A clinic site for patients who may be older, homebound or caring for someone. Text resizing, keyboard-friendly service filters and calling within reach.</p>
+        <a class="btn btn--ghost" href="case-study-magnolia-bark.html">Read the Magnolia Bark study</a>
+      </div>
+    </article>
+    <article class="project">
+      <a class="project__media" href="case-study-stayfinder.html" tabindex="-1" aria-hidden="true"><img src="img/stayfinder.png" alt="" loading="lazy"></a>
+      <div>
+        <p class="project__kind">AI product, live</p>
+        <h3>StayFinder AI</h3>
+        <p>A travel concierge that swaps the filter panel for a conversation, backed by the Claude API and live listings.</p>
+        <a class="btn btn--ghost" href="case-study-stayfinder.html">Read the StayFinder study</a>
+      </div>
+    </article>
+    <article class="project">
+      <a class="project__media" href="case-study-njem.html" tabindex="-1" aria-hidden="true"><img src="img/njem-hero.png" alt="" loading="lazy"></a>
+      <div>
+        <p class="project__kind">Artist client, live</p>
+        <h3>NJEM</h3>
+        <p>A one-scroll site and press kit for a DJ, taken from research to launch in five weeks.</p>
+        <a class="btn btn--ghost" href="case-study-njem.html">Read the NJEM study</a>
+      </div>
+    </article>
+    <article class="project">
+      <a class="project__media" href="case-study-sideral.html" tabindex="-1" aria-hidden="true"><img src="img/sideral.png" alt="" loading="lazy"></a>
+      <div>
+        <p class="project__kind">Brand website, live</p>
+        <h3>Sidéral</h3>
+        <p>A beauty brand with a storefront, cart and booking flow in vanilla JavaScript.</p>
+        <a class="btn btn--ghost" href="case-study-sideral.html">Read the Sidéral study</a>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -147,7 +108,7 @@
     <div class="section__head">
       <p class="section__eyebrow">More Shipped Work</p>
       <h2 class="section__title">Games, research &amp; systems</h2>
-      <p class="section__sub">Accessibility-first game design tested with real users, a game jam win, and full-stack data work.</p>
+      <p class="section__sub">Accessible games tested with real players, a game jam win, a full-stack data tool, and a site redesign that took program registrations from 20 to 70+.</p>
     </div>
     <div class="facts">
       <div class="fact"><span class="fact__label">Aug – Dec 2025</span><span><a href="https://sozark.itch.io/bandbuilder" target="_blank" rel="noopener">BandBuilder ↗</a> — accessibility-first music game/DAW hybrid, usability tested with users ages 5–8</span></div>
@@ -156,6 +117,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer class="footer">
 <div class="wrap">

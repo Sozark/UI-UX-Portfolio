@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Magnolia Bark Clinic — Case Study — Noah C. Jones</title>
+<meta name="description" content="Designing and building an accessible website for a New Orleans wound and primary care clinic.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>
+(function(){
+  try{
+    var t = localStorage.getItem('theme');
+    if(t === 'light' || t === 'dark'){ document.documentElement.setAttribute('data-theme', t); }
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav">
+  <div class="nav__row">
+    <a href="index.html" class="nav__logo">Noah C. Jones</a>
+    <ul class="nav__links">
+      <li><a href="index.html" class="active">Work</a></li>
+      <li><a href="about.html" >About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav__actions">
+      <a href="contact.html" class="nav__cta">Let's talk</a>
+      <button class="theme-toggle" data-theme-toggle type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="nav__mobile">
+    <a href="index.html">Work</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<main id="main">
+<div class="wrap">
+  <a href="index.html" class="cs-back">← Back to work</a>
+  <div class="cs-hero">
+    <h1 class="cs-hero__title">Magnolia Bark Clinic</h1>
+    <p class="cs-hero__lede">A website I designed and built for a nurse practitioner-led wound care and primary care clinic serving Algiers and Greater New Orleans.</p>
+    <div class="cs-meta">
+      <div><p class="cs-meta__label">Role</p><p class="cs-meta__value">Designer &amp; developer</p></div>
+      <div><p class="cs-meta__label">Client</p><p class="cs-meta__value">Magnolia Bark Clinic</p></div>
+      <div><p class="cs-meta__label">Services covered</p><p class="cs-meta__value">Five clinical programs</p></div>
+      <div><p class="cs-meta__label">Area</p><p class="cs-meta__value">Four parishes</p></div>
+    </div>
+    <!-- Add a "View live site" button here once you have the public URL -->
+  </div>
+  <div class="cs-media"><img src="img/magnolia-home.jpg" alt="Magnolia Bark home page: dark hero with gold appointment button, phone number and text size controls"></div>
+</div>
+<div class="cs-body"><div class="wrap">
+<div class="cs-section">
+<h2 class="cs-section__title">Who has to use it</h2>
+<p class="cs-section__body">The site speaks to patients, family caregivers, referring physicians and hospital discharge planners. Someone arranging care for a parent and someone sending a referral arrive with different questions, and both need a fast route to the clinic.</p>
+
+</div>
+<div class="cs-section">
+<h2 class="cs-section__title">Decisions that shaped it</h2>
+<p class="cs-section__body"><strong>Accessibility is visible, not buried.</strong> A text size control (A, A+, A++) sits in the top bar, so nobody has to know their browser's zoom shortcut.</p>
+<p class="cs-section__body"><strong>The phone is never far.</strong> The number and hours lead the page and repeat in the hero, next to the appointment request, for people who would rather call than fill in a form.</p>
+<p class="cs-section__body"><strong>Contrast carries the brand.</strong> Black and gold come from the clinic's identity; dark gold is used for text on white, and the lighter gold for buttons and dark surfaces.</p>
+
+</div>
+<div class="cs-section">
+<h2 class="cs-section__title">Five services without five dead ends</h2>
+<p class="cs-section__body">Each specialty gets a plain summary card and its own link. A sixth card catches the visitor who doesn't know which one they need and sends them to a care coordinator.</p>
+<figure class="cs-figure"><img src="img/magnolia-specialties.jpg" alt="Six cards: five specialties and a referral card with a Contact Care Coordinator button" loading="lazy"><figcaption>The sixth card turns an unsure visitor into a contact.</figcaption></figure><p class="cs-section__body">On the services page, tabs filter the five programs, work with the left and right arrow keys, and keep an all-services view for people who want to scan everything.</p>
+<figure class="cs-figure"><img src="img/magnolia-services.jpg" alt="Services page with specialty filter tabs above the Advanced Wound Care detail" loading="lazy"><figcaption>Filter first, then the detail and a request button specific to that program.</figcaption></figure>
+</div>
+<div class="cs-section">
+<h2 class="cs-section__title">What I took from it</h2>
+<p class="cs-section__body">Healthcare design is mostly about lowering effort for someone who is already stretched. Larger text, a visible phone number and an obvious first step matter more here than any flourish.</p>
+
+</div>
+</div></div>
+<div class="cs-next"><div class="wrap">
+  <p class="cs-next__label">Next case study</p>
+  <h2 class="cs-next__title">StayFinder AI</h2>
+  <a href="case-study-stayfinder.html" class="cs-next__link">View case study</a>
+</div></div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__row">
+      <p class="footer__name">Noah C. Jones</p>
+      <div class="footer__links">
+        <a href="index.html">Work</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/Sozark" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
